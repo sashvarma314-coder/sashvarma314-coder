@@ -4,13 +4,13 @@
 
 Penang, Malaysia · [sashvarma314@gmail.com](mailto:sashvarma314@gmail.com)
 
-I'm a Diploma in Information Technology (Digital Technology) student at Politeknik Balik Pulau. In 2026 I completed my industrial training as an IT Support Technician Intern at Flex Penang (Plant 5), an electronics manufacturing plant, supporting both office users and production machines. I also build things: an offline AI tool that converts test documents, an IoT plant monitor that won a gold medal, and scripts that take repetitive work out of IT support.
+I have completed my studies for the Diploma in Information Technology (Digital Technology) at Politeknik Balik Pulau. In 2026 I did my industrial training as an IT Support Technician Intern at Flex Penang (Plant 5), an electronics manufacturing plant, supporting both office users and production machines. I also build things: an offline AI tool that converts test documents, an IoT plant monitor that won a gold medal, and scripts that take repetitive work out of IT support.
 
 **Open to IT support, desktop support and production IT roles.**
 
 ## Projects
 
-### AI Test Case Migrator
+### [AI Test Case Migrator](https://github.com/sashvarma314-coder/ai-test-case-migrator)
 
 Internship project, 2026
 
