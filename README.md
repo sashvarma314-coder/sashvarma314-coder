@@ -26,7 +26,7 @@ An ESP32 device reads soil moisture, temperature, humidity and distance, sends t
 
 `ESP32` `Arduino C++` `Python` `Firebase` `Discord` `DialoGPT`
 
-### Office Removal Automation
+### [Office Removal Automation](https://github.com/sashvarma314-coder/office-removal-automation)
 
 Windows batch scripts that silently uninstall Microsoft Office from one PC, or from a list of domain-joined PCs, handling up to 10 at a time. They skip PCs that are offline, restart each PC only after a successful removal, and report the result for every PC.
 
